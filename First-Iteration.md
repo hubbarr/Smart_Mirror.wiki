@@ -3,5 +3,5 @@
 Initial Design
 
 <p align="center">
-<img  src="https://github.com/hubbarr/Range-Finder-ECE-387-Midterm/blob/master/HCSR04.png">
+<img  src="https://github.com/hubbarr/Smart_Mirror/blob/master/iteration1.PNG">
 </p>
