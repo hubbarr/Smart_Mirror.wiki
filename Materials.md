@@ -10,5 +10,5 @@
 * Monitor - $75
 * Misc. Wires and Resistors - $5.00
 
-Total Cost: $233.00
+Total Cost: $244.00
 
