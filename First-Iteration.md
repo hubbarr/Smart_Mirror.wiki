@@ -12,10 +12,12 @@ Initial Design:
 <img  src="https://github.com/hubbarr/Smart_Mirror/blob/master/iteration1.PNG">
 </p>
 <br>
-Our first iteration followed our proposal very closely. As we researched smart mirrors we found the Smart Mirror operating system which had predefined modules that would allow us to control the mirror in the ways we desired. 
+Our first iteration followed our proposal very closely. As we researched smart mirrors we found the Smart Mirror operating system which had predefined modules that would allow us to control the mirror in the ways we desired: 
 <br>
-Magic Mirror operating system can be found here: https://magicmirror.builders/
+* Magic Mirror operating system can be found here: https://magicmirror.builders/
 <br>
-Ultrasonic sensor module: https://github.com/Matzefication/MMM-Move
+* Ultrasonic sensor module: https://github.com/Matzefication/MMM-Move
 <br>
-Fitbit module: https://forum.magicmirror.builders/topic/6/mmm-fitbit
+* Fitbit module: https://forum.magicmirror.builders/topic/6/mmm-fitbit
+
+Upon testing the ultrasonic sensors with the hand control we found them to be inaccurate and inconsistent, interfering with each other and the surrounding environment. We decided to replace the ultrasonic sensors with 4 break beam sensors which can be found in the second iteration of the design. 
